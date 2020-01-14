@@ -1,0 +1,1 @@
+Useful functions and base knowledge for the projects
