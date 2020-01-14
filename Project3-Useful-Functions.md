@@ -19,9 +19,6 @@
     + 기본적으로 default_wake_function, nr_exclusive 는 대개 1
     + default_wake_function 함수는 wait_queue_t 의 private(task)를 run queue에 넣어서 스케쥴링에 의해 잠든 부분부터 깨우게 한다.
 
-
----
-
 # wait는 어떻게 process를 rq에서 삭제할까?
 
 1. `wait.h` 에 있는 `wait_event_interrupt`를 호출하게 되면 `DEFINE_WAIT` 매크로를 호출하게 되는데. 이 매크로는 process의 wait_queue에 queue의 이름과 current를 등록하게 된다.
